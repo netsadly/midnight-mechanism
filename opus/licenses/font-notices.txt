@@ -1,0 +1,21 @@
+# Font notices from the embedded WOFF2 files
+
+The following notices are transcribed from the three fonts supplied with
+this build. Both font families are distributed under the SIL Open Font
+License, Version 1.1. The original notices and license texts are retained
+in the two accompanying OFL files.
+
+Noto Serif CJK SC (zh.woff2)
+© 2017-2024 Adobe (http://www.adobe.com/).
+Version: Version 2.003;hotconv 1.1.1;makeotfexe 2.6.0
+See Noto-Serif-CJK-OFL.txt
+
+IM FELL Double Pica Roman (fell.woff2)
+© 2007 Igino Marini (www.iginomarini.com) With Reserved Font Name IM FELL Double Pica Roman
+Version: 3.00
+See IM-Fell-Double-Pica-OFL.txt
+
+IM FELL Double Pica Italic (fell-i.woff2)
+© 2007 Igino Marini (www.iginomarini.com) with reserved name IM FELL Double Pica Italic
+Version: 3.00
+See IM-Fell-Double-Pica-OFL.txt
